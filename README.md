@@ -1,5 +1,7 @@
 # AI-Powered WhatsApp Personal Expense & Financial Insights Assistant
 
+[Experiment screenshots](experiments/)
+
 A personal expense tracker that lives entirely inside WhatsApp.
 No website. No mobile app. No dashboard. You send a message or a photo of
 a bill, and the assistant reads it, understands it, categorises it with a
