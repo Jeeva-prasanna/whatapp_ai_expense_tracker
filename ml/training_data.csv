@@ -1,0 +1,600 @@
+text,category
+pizza for dinner,Food
+restaurant lunch,Food
+burger and fries,Food
+masala dosa,Food
+chicken biryani,Food
+paneer butter masala,Food
+veg thali,Food
+north indian thali,Food
+chole bhature,Food
+pav bhaji,Food
+idli vada sambar,Food
+samosa and chai,Food
+vada pav,Food
+momos,Food
+fried rice and manchurian,Food
+hakka noodles,Food
+pasta alfredo,Food
+chicken shawarma,Food
+seekh kebab,Food
+tandoori chicken,Food
+butter naan and dal,Food
+egg curry meal,Food
+fish fry,Food
+prawn curry,Food
+sandwich and juice,Food
+grilled sandwich,Food
+club sandwich,Food
+cold coffee,Food
+cappuccino at cafe,Food
+filter coffee,Food
+masala tea,Food
+green tea at cafe,Food
+milkshake,Food
+fresh lime soda,Food
+cool drink,Food
+ice cream cone,Food
+chocolate pastry,Food
+birthday cake,Food
+gulab jamun sweets,Food
+rasgulla box,Food
+dessert after dinner,Food
+swiggy order,Food
+zomato food order,Food
+food delivery charges,Food
+dominos pizza order,Food
+mcdonalds meal,Food
+kfc chicken bucket,Food
+subway sandwich,Food
+burger king combo,Food
+pizza hut dinner,Food
+starbucks coffee,Food
+cafe coffee day bill,Food
+barista coffee,Food
+restaurant bill with friends,Food
+dinner with family at hotel,Food
+buffet lunch,Food
+sunday brunch,Food
+office canteen lunch,Food
+college canteen snacks,Food
+mess bill for month,Food
+tiffin service,Food
+dhaba dinner on highway,Food
+food court meal at mall,Food
+street food chaat,Food
+pani puri,Food
+late night snacks,Food
+team dinner treat,Food
+birthday treat for friends,Food
+breakfast at hotel,Food
+evening snacks,Food
+biryani takeaway,Food
+hotel dinner bill,Food
+lunch outside office,Food
+eating out,Food
+bakery puffs and cake,Food
+donut and coffee,Food
+waffle,Food
+sushi platter,Food
+chinese takeaway,Food
+thali at restaurant,Food
+bought vegetables,Groceries
+milk and rice,Groceries
+weekly vegetables,Groceries
+tomatoes and onions,Groceries
+potatoes and onions,Groceries
+green vegetables,Groceries
+leafy vegetables from market,Groceries
+fresh fruits,Groceries
+apples and bananas,Groceries
+mangoes from market,Groceries
+watermelon,Groceries
+oranges,Groceries
+rice bag 10kg,Groceries
+basmati rice,Groceries
+wheat flour atta,Groceries
+toor dal,Groceries
+moong dal,Groceries
+chana dal,Groceries
+rajma and chole,Groceries
+sugar and salt,Groceries
+cooking oil,Groceries
+sunflower oil can,Groceries
+ghee tin,Groceries
+milk packet,Groceries
+curd packet,Groceries
+paneer packet,Groceries
+butter pack,Groceries
+cheese slices,Groceries
+eggs tray,Groceries
+bread loaf,Groceries
+brown bread,Groceries
+tea powder,Groceries
+coffee powder,Groceries
+spices and masala,Groceries
+turmeric powder,Groceries
+chilli powder,Groceries
+garam masala,Groceries
+biscuits packet,Groceries
+cornflakes box,Groceries
+oats packet,Groceries
+maggi noodles pack,Groceries
+pasta packet,Groceries
+poha and rava,Groceries
+dry fruits,Groceries
+almonds and cashews,Groceries
+raisins,Groceries
+ketchup bottle,Groceries
+jam bottle,Groceries
+honey bottle,Groceries
+pickle jar,Groceries
+coconut oil for cooking,Groceries
+ginger and garlic,Groceries
+curry leaves,Groceries
+chicken from butcher shop,Groceries
+mutton from market,Groceries
+fish from market,Groceries
+frozen peas,Groceries
+frozen paratha,Groceries
+monthly grocery shopping,Groceries
+grocery items,Groceries
+provision store bill,Groceries
+kirana store bill,Groceries
+supermarket shopping,Groceries
+dmart shopping,Groceries
+big bazaar monthly shopping,Groceries
+reliance fresh vegetables,Groceries
+more supermarket bill,Groceries
+ration items for month,Groceries
+blinkit grocery order,Groceries
+zepto grocery delivery,Groceries
+bigbasket order,Groceries
+vegetable vendor payment,Groceries
+petrol for bike,Transportation
+petrol for car,Transportation
+diesel for car,Transportation
+fuel refill,Transportation
+full tank petrol,Transportation
+petrol pump payment,Transportation
+uber ride,Transportation
+uber to office,Transportation
+ola cab booking,Transportation
+ola auto,Transportation
+rapido bike ride,Transportation
+auto rickshaw fare,Transportation
+auto to station,Transportation
+taxi fare,Transportation
+cab fare to office,Transportation
+shared cab to work,Transportation
+bus ticket,Transportation
+city bus fare,Transportation
+monthly bus pass,Transportation
+metro card recharge,Transportation
+metro ride to office,Transportation
+metro token,Transportation
+local train ticket,Transportation
+suburban train pass,Transportation
+parking fee at mall,Transportation
+parking charges,Transportation
+toll charges on highway,Transportation
+fastag recharge,Transportation
+daily commute expense,Transportation
+bike service at garage,Transportation
+car service charges,Transportation
+bike repair,Transportation
+puncture repair,Transportation
+engine oil change,Transportation
+car wash,Transportation
+tyre replacement,Transportation
+battery replacement for bike,Transportation
+scooter petrol,Transportation
+auto fare to college,Transportation
+ride to railway station,Transportation
+cab to airport,Transportation
+office cab charges,Transportation
+bicycle repair,Transportation
+helmet strap repair,Transportation
+vehicle servicing,Transportation
+chain lubrication,Transportation
+bought new shoes,Shopping
+amazon headphones,Shopping
+sports shoes,Shopping
+formal shoes,Shopping
+sandals,Shopping
+slippers,Shopping
+sneakers online,Shopping
+t shirt,Shopping
+casual shirt,Shopping
+formal shirt,Shopping
+jeans,Shopping
+trousers,Shopping
+kurta,Shopping
+saree for function,Shopping
+party dress,Shopping
+winter jacket,Shopping
+sweater,Shopping
+socks pack,Shopping
+innerwear,Shopping
+night wear,Shopping
+wrist watch,Shopping
+sunglasses,Shopping
+backpack,Shopping
+handbag,Shopping
+wallet,Shopping
+leather belt,Shopping
+cap,Shopping
+scarf,Shopping
+bluetooth earphones,Shopping
+wireless headphones,Shopping
+bluetooth speaker,Shopping
+new mobile phone,Shopping
+mobile back cover,Shopping
+screen guard,Shopping
+phone charger,Shopping
+power bank,Shopping
+usb cable,Shopping
+pen drive,Shopping
+wireless mouse,Shopping
+mechanical keyboard,Shopping
+laptop bag,Shopping
+smart watch,Shopping
+fitness band,Shopping
+amazon order,Shopping
+flipkart order,Shopping
+myntra clothes order,Shopping
+ajio shopping,Shopping
+meesho order,Shopping
+online shopping,Shopping
+mall shopping,Shopping
+clothes shopping,Shopping
+shopping with family,Shopping
+gift for friend,Shopping
+birthday gift,Shopping
+anniversary gift,Shopping
+bedsheet set,Shopping
+curtains for room,Shopping
+pillow and cushion,Shopping
+kitchen utensils,Shopping
+steel water bottle,Shopping
+lunch box,Shopping
+luggage trolley bag,Shopping
+table lamp,Shopping
+study chair,Shopping
+mixer grinder,Shopping
+electric kettle,Shopping
+iron box,Shopping
+induction stove,Shopping
+television,Shopping
+refrigerator,Shopping
+washing machine,Shopping
+movie ticket,Entertainment
+cinema tickets for two,Entertainment
+pvr movie tickets,Entertainment
+inox movie booking,Entertainment
+bookmyshow tickets,Entertainment
+imax show,Entertainment
+netflix subscription,Entertainment
+amazon prime membership,Entertainment
+hotstar subscription,Entertainment
+sony liv subscription,Entertainment
+spotify premium,Entertainment
+youtube premium,Entertainment
+gaana subscription,Entertainment
+video game purchase,Entertainment
+steam game,Entertainment
+playstation game disc,Entertainment
+gaming top up,Entertainment
+in app purchase for game,Entertainment
+mobile game coins,Entertainment
+concert ticket,Entertainment
+music show ticket,Entertainment
+comedy show ticket,Entertainment
+standup comedy night,Entertainment
+theatre play ticket,Entertainment
+theme park entry,Entertainment
+water park ticket,Entertainment
+amusement park rides,Entertainment
+bowling with friends,Entertainment
+arcade games,Entertainment
+gaming zone,Entertainment
+club entry fee,Entertainment
+pub bill with friends,Entertainment
+party night,Entertainment
+new year party ticket,Entertainment
+dj night entry,Entertainment
+cricket match ticket,Entertainment
+ipl match ticket,Entertainment
+stadium ticket,Entertainment
+board game night,Entertainment
+escape room booking,Entertainment
+karaoke night,Entertainment
+museum entry ticket,Entertainment
+zoo entry ticket,Entertainment
+aquarium tickets,Entertainment
+outing with friends,Entertainment
+picnic expenses,Entertainment
+paracetamol tablets,Healthcare
+crocin tablets,Healthcare
+cough syrup,Healthcare
+antibiotic tablets,Healthcare
+antacid tablets,Healthcare
+pain killer tablets,Healthcare
+medicines from pharmacy,Healthcare
+medical store bill,Healthcare
+chemist bill,Healthcare
+apollo pharmacy purchase,Healthcare
+medplus medicines,Healthcare
+doctor consultation fee,Healthcare
+doctor visit charges,Healthcare
+specialist consultation,Healthcare
+dentist appointment,Healthcare
+dental cleaning,Healthcare
+tooth filling,Healthcare
+root canal treatment,Healthcare
+eye checkup,Healthcare
+spectacles new frame,Healthcare
+contact lens solution,Healthcare
+blood test,Healthcare
+full body checkup,Healthcare
+lab test charges,Healthcare
+x ray charges,Healthcare
+ct scan,Healthcare
+mri scan,Healthcare
+ultrasound scan,Healthcare
+hospital bill,Healthcare
+hospital admission charges,Healthcare
+surgery cost,Healthcare
+physiotherapy session,Healthcare
+vaccination charges,Healthcare
+flu shot,Healthcare
+ambulance charges,Healthcare
+clinic visit,Healthcare
+nursing charges,Healthcare
+ayurvedic medicine,Healthcare
+homeopathy medicine,Healthcare
+herbal tablets,Healthcare
+vitamin d tablets,Healthcare
+calcium tablets,Healthcare
+iron supplement,Healthcare
+inhaler refill,Healthcare
+insulin injection,Healthcare
+thermometer,Healthcare
+bandage and dettol,Healthcare
+first aid items,Healthcare
+pain relief spray,Healthcare
+knee cap support,Healthcare
+bp monitor,Healthcare
+college fees,Education
+semester fee payment,Education
+school fees,Education
+tuition fees,Education
+coaching class fees,Education
+exam fees,Education
+admission fee,Education
+hostel fees,Education
+college bus fee,Education
+library membership fee,Education
+lab fee,Education
+textbooks for semester,Education
+reference books,Education
+engineering textbook,Education
+notebooks and registers,Education
+stationery items,Education
+pens and pencils,Education
+geometry box,Education
+drawing sheets,Education
+chart paper for project,Education
+project materials,Education
+printing charges for project,Education
+photocopy charges,Education
+xerox of notes,Education
+spiral binding of report,Education
+online course purchase,Education
+udemy course,Education
+coursera subscription,Education
+python programming course,Education
+certification exam fee,Education
+gate coaching fees,Education
+ielts coaching class,Education
+spoken english class,Education
+entrance exam application fee,Education
+question bank purchase,Education
+previous year papers,Education
+lab manual,Education
+record book,Education
+scientific calculator,Education
+workshop registration fee,Education
+seminar registration,Education
+technical fest fee,Education
+study material for exam,Education
+practical file,Education
+electricity bill,Bills
+electricity payment for month,Bills
+current bill payment,Bills
+water bill,Bills
+water tax,Bills
+gas cylinder booking,Bills
+gas bill,Bills
+piped gas bill,Bills
+mobile recharge,Bills
+prepaid recharge,Bills
+postpaid mobile bill,Bills
+jio recharge,Bills
+airtel recharge,Bills
+vi recharge,Bills
+broadband bill,Bills
+wifi bill,Bills
+internet bill,Bills
+fiber connection bill,Bills
+dth recharge,Bills
+tata sky recharge,Bills
+cable tv bill,Bills
+house rent,Bills
+monthly rent payment,Bills
+room rent,Bills
+pg rent,Bills
+society maintenance charges,Bills
+apartment maintenance,Bills
+property tax,Bills
+municipal tax,Bills
+insurance premium,Bills
+lic premium payment,Bills
+health insurance premium,Bills
+vehicle insurance renewal,Bills
+credit card bill payment,Bills
+loan emi,Bills
+home loan emi,Bills
+bike emi payment,Bills
+personal loan installment,Bills
+newspaper monthly bill,Bills
+milk delivery bill,Bills
+maid salary,Bills
+cook salary,Bills
+watchman charges,Bills
+cylinder refill,Bills
+electricity board payment,Bills
+flight ticket booking,Travel
+air ticket to delhi,Travel
+indigo flight booking,Travel
+return flight tickets,Travel
+train ticket to hometown,Travel
+irctc booking,Travel
+tatkal train ticket,Travel
+sleeper class ticket,Travel
+ac coach train booking,Travel
+bus ticket to bangalore,Travel
+volvo bus booking,Travel
+redbus booking,Travel
+overnight bus ticket,Travel
+hotel booking for trip,Travel
+oyo room booking,Travel
+resort stay,Travel
+airbnb stay,Travel
+homestay booking,Travel
+lodge charges,Travel
+goa trip expenses,Travel
+manali trip,Travel
+weekend getaway,Travel
+family vacation expenses,Travel
+holiday package,Travel
+tour package booking,Travel
+sightseeing charges,Travel
+cab booked for trip,Travel
+rented scooter on trip,Travel
+visa application fee,Travel
+passport renewal fee,Travel
+travel insurance,Travel
+airport lounge access,Travel
+excess baggage charges,Travel
+tourist entry ticket,Travel
+monument entry fee,Travel
+trekking trip cost,Travel
+camping trip,Travel
+houseboat booking,Travel
+honeymoon package,Travel
+pilgrimage trip,Travel
+hill station trip,Travel
+beach resort booking,Travel
+shampoo bottle,Personal Care
+hair conditioner,Personal Care
+hair oil,Personal Care
+coconut hair oil,Personal Care
+bathing soap,Personal Care
+body wash,Personal Care
+face wash,Personal Care
+face cream,Personal Care
+moisturizer,Personal Care
+sunscreen lotion,Personal Care
+body lotion,Personal Care
+talcum powder,Personal Care
+deodorant spray,Personal Care
+perfume,Personal Care
+toothpaste,Personal Care
+toothbrush,Personal Care
+mouthwash,Personal Care
+dental floss,Personal Care
+shaving cream,Personal Care
+razor blades,Personal Care
+beard trimmer,Personal Care
+beard oil,Personal Care
+hair gel,Personal Care
+hair colour,Personal Care
+comb and hair brush,Personal Care
+nail cutter,Personal Care
+haircut at salon,Personal Care
+salon visit,Personal Care
+hair spa treatment,Personal Care
+beard trim at salon,Personal Care
+facial at parlour,Personal Care
+clean up facial,Personal Care
+waxing at parlour,Personal Care
+threading,Personal Care
+manicure,Personal Care
+pedicure,Personal Care
+beauty parlour bill,Personal Care
+spa massage,Personal Care
+head massage,Personal Care
+makeup items,Personal Care
+lipstick,Personal Care
+foundation cream,Personal Care
+kajal,Personal Care
+nail polish,Personal Care
+compact powder,Personal Care
+sanitary pads,Personal Care
+hand sanitizer,Personal Care
+wet wipes,Personal Care
+tissue paper roll,Personal Care
+grooming kit,Personal Care
+skincare products,Personal Care
+cosmetics shopping,Personal Care
+temple donation,Other
+donation to charity,Other
+donated to ngo,Other
+money given to beggar,Other
+offering at temple,Other
+gift money to relative,Other
+cash gift for wedding,Other
+shagun envelope,Other
+tip to waiter,Other
+tip to delivery boy,Other
+traffic fine,Other
+late payment penalty,Other
+library fine,Other
+atm withdrawal charges,Other
+bank service charges,Other
+cheque book charges,Other
+demand draft charges,Other
+courier charges,Other
+speed post charges,Other
+postage stamps,Other
+laundry charges,Other
+dry cleaning,Other
+ironing clothes,Other
+shoe repair,Other
+watch repair,Other
+key duplicate,Other
+locksmith charges,Other
+plumber charges,Other
+electrician charges,Other
+carpenter work,Other
+house painting work,Other
+pest control service,Other
+house cleaning service,Other
+water can delivery,Other
+pet food,Other
+dog grooming,Other
+cat litter,Other
+plant pots and soil,Other
+gardening items,Other
+lent money to friend,Other
+borrowed amount returned,Other
+miscellaneous expense,Other
+unknown expense,Other
+petty cash,Other
+photo printing,Other
+passport size photos,Other
+lamination charges,Other
+notary charges,Other
+affidavit charges,Other
+registration charges,Other

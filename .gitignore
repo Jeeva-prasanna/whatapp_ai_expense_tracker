@@ -1,0 +1,31 @@
+# Secrets - NEVER commit this file
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Uploaded receipt photos (they are user data)
+uploads/*
+!uploads/.gitkeep
+
+# Trained model - regenerate it with: python ml/train_model.py
+ml/expense_classifier.pkl
+ml/confusion_matrix.png
+
+# NLTK data downloaded at runtime
+nltk_data/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local server logs
+/server.stdout.log
+/server.stderr.log
