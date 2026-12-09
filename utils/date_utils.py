@@ -1,22 +1,3 @@
-"""
-utils/date_utils.py
-===================
-Everything about dates lives here.
-
-Two different jobs:
-
-1.  Understand the date a *user* typed:
-        "yesterday", "26/08/2026", "on 5th Aug", "3 days ago"
-2.  Understand the date printed on a *receipt*:
-        "Date: 26-08-2026", "26 Aug 2026", "2026-08-26"
-
-...plus the small calendar helpers the monthly reports need
-(first/last day of a month, previous month, month names).
-
-IMPORTANT: we read numeric dates in the Indian style, day first.
-So 05/08/2026 means 5 August 2026, not 8 May 2026.
-"""
-
 import calendar
 import re
 from datetime import date, datetime, timedelta
